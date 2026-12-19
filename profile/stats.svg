@@ -1,87 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img">
   <defs>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="scanlines" x="0" y="0" width="400" height="4" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="400" height="1" fill="#000000" opacity="0.1"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
   </defs>
+  <rect width="400" height="220" rx="16" fill="url(#bg)" stroke="#30363D"/>
+  <circle cx="374" cy="26" r="3" fill="#58A6FF">
+    <animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="24" y="29" fill="#58A6FF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GITHUB // STATUS</text>
+  <line x1="24" y1="38" x2="376" y2="38" stroke="#30363D"/>
   
-  <rect width="400" height="140" fill="#0D1117" rx="12" stroke="#30363D" stroke-width="1" />
-  <rect width="400" height="140" fill="url(#scanlines)" rx="12" />
-  
-  <!-- Corners decorativos estilo circuito -->
-  <rect x="15" y="15" width="10" height="10" fill="none" stroke="#00FF94" stroke-width="1" />
-  <rect x="375" y="15" width="10" height="10" fill="none" stroke="#00FF94" stroke-width="1" />
-  <rect x="15" y="115" width="10" height="10" fill="none" stroke="#00FF94" stroke-width="1" />
-  <rect x="375" y="115" width="10" height="10" fill="none" stroke="#00FF94" stroke-width="1" />
-  
-  <text x="200" y="28" font-family="monospace" font-size="14" fill="#00FF94" text-anchor="middle" font-weight="bold" letter-spacing="2">GITHUB_STATS</text>
-  <line x1="50" y1="38" x2="350" y2="38" stroke="#00FF94" stroke-width="1" opacity="0.5" />
-  <line x1="50" y1="40" x2="350" y2="40" stroke="#00FF94" stroke-width="1" opacity="0.3" stroke-dasharray="2 2" />
-
-  <rect x="30" y="43" width="340" height="24" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
-  <rect x="32" y="45" width="2" height="20" fill="#00FF94" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
-  </rect>
-  <text x="45" y="59" font-family="monospace" font-size="11" fill="#8B949E">Repositories</text>
-  <text x="355" y="59" font-family="monospace" font-size="11" fill="#00FF94" text-anchor="end" font-weight="bold">15</text>
-
-  <rect x="30" y="63" width="340" height="24" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
-  <rect x="32" y="65" width="2" height="20" fill="#FF00FF" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
-  </rect>
-  <text x="45" y="79" font-family="monospace" font-size="11" fill="#8B949E">Followers</text>
-  <text x="355" y="79" font-family="monospace" font-size="11" fill="#FF00FF" text-anchor="end" font-weight="bold">47</text>
-
-  <rect x="30" y="83" width="340" height="24" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
-  <rect x="32" y="85" width="2" height="20" fill="#00FFFF" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
-  </rect>
-  <text x="45" y="99" font-family="monospace" font-size="11" fill="#8B949E">Following</text>
-  <text x="355" y="99" font-family="monospace" font-size="11" fill="#00FFFF" text-anchor="end" font-weight="bold">55</text>
-
-  <rect x="30" y="103" width="340" height="24" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
-  <rect x="32" y="105" width="2" height="20" fill="#FFD43B" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
-  </rect>
-  <text x="45" y="119" font-family="monospace" font-size="11" fill="#8B949E">Stars</text>
-  <text x="355" y="119" font-family="monospace" font-size="11" fill="#FFD43B" text-anchor="end" font-weight="bold">4</text>
-
-  <rect x="30" y="123" width="340" height="24" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
-  <rect x="32" y="125" width="2" height="20" fill="#FF6B6B" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
-  </rect>
-  <text x="45" y="139" font-family="monospace" font-size="11" fill="#8B949E">Forks</text>
-  <text x="355" y="139" font-family="monospace" font-size="11" fill="#FF6B6B" text-anchor="end" font-weight="bold">0</text>
-
-  <!-- Linha de dados animada -->
-  <line x1="50" y1="125" x2="350" y2="125" stroke="#FF00FF" stroke-width="1" opacity="0.3" />
-  <rect x="50" y="125" width="100" height="1" fill="#FF00FF">
-    <animate attributeName="x" values="50;350;50" dur="3s" repeatCount="indefinite" />
-  </rect>
-  
-  <!-- Pixels decorativos -->
-  <g opacity="0.4">
-    <rect x="30" y="20" width="2" height="2" fill="#00FF94">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" />
-    </rect>
-    <rect x="368" y="20" width="2" height="2" fill="#00FF94">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="0.5s" />
-    </rect>
-    <rect x="30" y="110" width="2" height="2" fill="#00FF94">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="1s" />
-    </rect>
-    <rect x="368" y="110" width="2" height="2" fill="#00FF94">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="1.5s" />
+  <g transform="translate(24 49)">
+    <rect width="352" height="29" rx="8" fill="#161B22" stroke="#30363D"/>
+    <rect x="0" width="4" height="29" rx="2" fill="#58A6FF"/>
+    <text x="15" y="19" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="12">Commits</text>
+    <text x="337" y="19" fill="#58A6FF" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">674</text>
+  </g>
+  <g transform="translate(24 86)">
+    <rect width="352" height="29" rx="8" fill="#161B22" stroke="#30363D"/>
+    <rect x="0" width="4" height="29" rx="2" fill="#00FF94"/>
+    <text x="15" y="19" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="12">Repos</text>
+    <text x="337" y="19" fill="#00FF94" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">20</text>
+  </g>
+  <g transform="translate(24 123)">
+    <rect width="352" height="29" rx="8" fill="#161B22" stroke="#30363D"/>
+    <rect x="0" width="4" height="29" rx="2" fill="#FF00FF"/>
+    <text x="15" y="19" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="12">Followers</text>
+    <text x="337" y="19" fill="#FF00FF" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">30</text>
+  </g>
+  <g transform="translate(24 160)">
+    <rect width="352" height="29" rx="8" fill="#161B22" stroke="#30363D"/>
+    <rect x="0" width="4" height="29" rx="2" fill="#FFD43B"/>
+    <text x="15" y="19" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="12">Stars</text>
+    <text x="337" y="19" fill="#FFD43B" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">4</text>
+  </g>
+  <g transform="translate(24 205)">
+    <rect width="352" height="6" rx="3" fill="#21262D"/>
+    <rect width="352" height="6" rx="3" fill="#58A6FF">
+      <animate attributeName="width" values="24;352;24" dur="5s" repeatCount="indefinite"/>
     </rect>
   </g>
-  
-  <!-- Gatinho discreto -->
-  <text x="370" y="20" font-family="monospace" font-size="8" fill="#30363D" opacity="0.2">=^..^=</text>
 </svg>
